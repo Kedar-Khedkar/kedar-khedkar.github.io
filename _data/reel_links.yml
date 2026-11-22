@@ -1,6 +1,81 @@
 # Links shown on the Reel Links tab. Add new entries at the top.
-# name, url, description are required; reel is optional.
-- name: Example App
-  url: https://example.com
-  description: Replace this with the first app or site from your reels.
-  reel: Reel topic, Nov 2026
+# name and description are required. website, github, playstore and reel are optional;
+# each link field that is set shows as a button on the card.
+- name: Obtainium
+  description: Tracks apps you installed from GitHub, F-Droid and 20+ other sources, and updates them for you.
+  github: https://github.com/ImranR98/Obtainium
+  reel: Keep sideloaded apps updated, Nov 2026
+
+- name: CleanYourTV
+  description: Debloats Android TV and Google TV over Wi-Fi and installs a clean, Apple TV-style home screen.
+  github: https://github.com/Gathin23/cleanyourtv
+  reel: Ad-free TV home screen, Nov 2026
+
+- name: Gander
+  description: Offline, zero-permission viewer for PDF, Office files, ZIP, STL, media, Markdown and code.
+  github: https://github.com/mokshablr/gander
+  playstore: https://play.google.com/store/apps/details?id=com.arjun.gander
+  reel: Open any file offline, Nov 2026
+
+- name: PhoneBox
+  description: Turns an old Android phone into a live desk dashboard and control panel for your PC.
+  github: https://github.com/ersinkoc/phonebox
+  reel: Old phone as a PC panel, Nov 2026
+
+- name: Photoo
+  description: Swipe through your gallery like cards to delete, favorite or file photos, and find blurry shots and duplicates.
+  github: https://github.com/xigua222/photoo
+  reel: Clean up your gallery, Nov 2026
+
+- name: Zenith
+  description: Makes you solve a sum, breathe or walk before a distracting app opens. Includes a Bedtime Mode.
+  github: https://github.com/1372Slash/Zenith
+  reel: Slow down distracting apps, Nov 2026
+
+- name: Orion Store
+  description: Installs and updates open-source Android apps straight from GitHub, GitLab and Codeberg, with VirusTotal scans.
+  github: https://github.com/RookieEnough/Orion-Store
+  reel: Open-source app store, Nov 2026
+
+- name: File Navigator
+  description: Notices new screenshots, downloads and photos, and moves them to the right folder automatically.
+  github: https://github.com/w2sv/FileNavigator
+  playstore: https://play.google.com/store/apps/details?id=com.w2sv.filenavigator
+  reel: Sort your Downloads folder, Nov 2026
+
+- name: Jellyfin
+  description: Self-hosted media server that plays your movies and shows on any screen in the house.
+  website: https://jellyfin.org
+  github: https://github.com/jellyfin/jellyfin
+  playstore: https://play.google.com/store/apps/details?id=org.jellyfin.mobile
+  reel: Self-hosted media stack, Nov 2026
+
+- name: Seerr
+  description: Lets family request movies and shows for your media server (Overseerr and Jellyseerr merged).
+  github: https://github.com/seerr-team/seerr
+  reel: Self-hosted media stack, Nov 2026
+
+- name: Sonarr
+  description: Tracks your TV shows and files every new episode into the right season.
+  website: https://sonarr.tv
+  github: https://github.com/Sonarr/Sonarr
+  reel: Self-hosted media stack, Nov 2026
+
+- name: Radarr
+  description: Does the same for movies, and upgrades the quality when a better copy shows up.
+  website: https://radarr.video
+  github: https://github.com/Radarr/Radarr
+  reel: Self-hosted media stack, Nov 2026
+
+- name: Bazarr
+  description: Fetches subtitles for your shows and movies in every language you pick.
+  website: https://www.bazarr.media
+  github: https://github.com/morpheus65535/bazarr
+  reel: Self-hosted media stack, Nov 2026
+
+- name: Immich
+  description: Self-hosted Google Photos alternative with auto backup, face recognition and smart search.
+  website: https://immich.app
+  github: https://github.com/immich-app/immich
+  playstore: https://play.google.com/store/apps/details?id=app.alextran.immich
+  reel: Replace Google Photos, Nov 2026

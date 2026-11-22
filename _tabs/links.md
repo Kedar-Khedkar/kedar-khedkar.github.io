@@ -11,13 +11,18 @@ Apps and websites I mention in my Instagram reels.
 <div class="row g-3" id="reel-links">
 {% for link in site.data.reel_links %}
 <div class="col-12 col-md-6 reel-card" data-search="{{ link.name | append: ' ' | append: link.description | append: ' ' | append: link.reel | downcase | escape }}">
-<a class="card h-100 text-decoration-none" href="{{ link.url }}" target="_blank" rel="noopener">
-<div class="card-body">
-<h5 class="card-title mb-2">{{ link.name }} <i class="fas fa-external-link-alt fa-xs ms-1"></i></h5>
+<div class="card h-100">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title mb-2">{{ link.name }}</h5>
 <p class="card-text mb-2">{{ link.description }}</p>
-{% if link.reel %}<small class="text-muted"><i class="fab fa-instagram me-1"></i>{{ link.reel }}</small>{% endif %}
+{% if link.reel %}<small class="text-muted mb-3"><i class="fab fa-instagram me-1"></i>{{ link.reel }}</small>{% endif %}
+<div class="mt-auto d-flex flex-wrap gap-2">
+{% if link.website %}<a class="btn btn-sm btn-outline-secondary" href="{{ link.website }}" target="_blank" rel="noopener"><i class="fas fa-globe me-1"></i>Website</a>{% endif %}
+{% if link.github %}<a class="btn btn-sm btn-outline-secondary" href="{{ link.github }}" target="_blank" rel="noopener"><i class="fab fa-github me-1"></i>GitHub</a>{% endif %}
+{% if link.playstore %}<a class="btn btn-sm btn-outline-secondary" href="{{ link.playstore }}" target="_blank" rel="noopener"><i class="fab fa-google-play me-1"></i>Play Store</a>{% endif %}
 </div>
-</a>
+</div>
+</div>
 </div>
 {% endfor %}
 </div>
