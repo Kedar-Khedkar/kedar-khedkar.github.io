@@ -1,0 +1,6 @@
+# Links shown on the Reel Links tab. Add new entries at the top.
+# name, url, description are required; reel is optional.
+- name: Example App
+  url: https://example.com
+  description: Replace this with the first app or site from your reels.
+  reel: Reel topic, Nov 2026
