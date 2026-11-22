@@ -25,7 +25,6 @@ tags:
 author: kedarkhedkar
 date: 2026-05-16 10:00:00 +0000
 slug: dbms-fundamentals-core-concepts-guide
-canonical_url: https://kedar-khedkar.github.io/posts/dbms-fundamentals-core-concepts-guide
 image:
 
 og_title: "DBMS Fundamentals: Core Concepts Every Dev Must Know"

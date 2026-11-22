@@ -9,7 +9,7 @@ tags: [nano, cheatsheet, text-editor, terminal]   # TAG names should always be l
 pin: false
 image:
     path: /assets/img/posts/nano-editor-cheatsheet.png
-    alt: BigQuery CLI Cheatsheet
+    alt: GNU Nano text editor cheatsheet
 ---
 
 # 📝 GNU Nano Developer Shortcut Guide

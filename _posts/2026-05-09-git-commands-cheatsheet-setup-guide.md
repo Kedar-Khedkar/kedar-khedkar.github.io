@@ -27,7 +27,6 @@ tags:
 author: kedarkhedkar
 date: 2026-05-09 10:00:00 +0000
 slug: git-commands-cheatsheet-setup-guide
-canonical_url: https://kedar-khedkar.github.io/posts/git-commands-cheatsheet-setup-guide
 image:
     path: /assets/img/posts/github-cheatsheet.png
     alt: github cheatsheet illustration

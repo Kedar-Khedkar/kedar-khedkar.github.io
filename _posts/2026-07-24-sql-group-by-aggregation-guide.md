@@ -27,7 +27,6 @@ tags:
 author: kedarkhedkar
 date: 2026-07-24 10:00:00 +0000
 slug: sql-group-by-aggregation-guide
-canonical_url: https://kedar-khedkar.github.io/posts/sql-group-by-aggregation-guide
 image:
   path: /assets/img/posts/group-by-aggregation-in-sql.png
   alt: SQL GROUP BY and Aggregation

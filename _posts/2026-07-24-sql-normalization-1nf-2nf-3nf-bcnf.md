@@ -27,7 +27,6 @@ tags:
 author: kedarkhedkar
 date: 2026-07-24 10:00:00 +0000
 slug: sql-normalization-1nf-2nf-3nf-bcnf
-canonical_url: https://kedar-khedkar.github.io/posts/sql-normalization-1nf-2nf-3nf-bcnf
 image:
     path: /assets/img/posts/normalization-in-sql.png
     alt: normalization in SQL

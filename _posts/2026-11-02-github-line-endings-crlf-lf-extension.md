@@ -29,7 +29,6 @@ tags:
 author: kedarkhedkar
 date: 2026-11-02 10:30:00 +0000
 slug: github-line-endings-crlf-lf-extension
-canonical_url: https://kedar-khedkar.github.io/posts/github-line-endings-crlf-lf-extension
 image:
     path: /assets/img/posts/fix-github-line-ending-thumbnail.png
     alt: github line ending thumbnail

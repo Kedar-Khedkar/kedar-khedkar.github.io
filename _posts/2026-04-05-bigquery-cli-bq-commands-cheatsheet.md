@@ -9,7 +9,6 @@ categories: [GCP, BigQuery]    # CATEGORY names should always be lowercase
 tags: [cheatsheet, bigquery, gcp, terminal]    # TAG names should always be lowercase
 pin: false
 slug: bigquery-cli-bq-commands-cheatsheet
-canonical_url: https://kedar-khedkar.github.io/posts/bigquery-cli-bq-commands-cheatsheet
 og_title: "BigQuery CLI Cheatsheet: Essential bq Commands Guide"
 og_description: "All essential BigQuery CLI (bq) commands in one place —
   datasets, tables, queries, load jobs & schema ops on GCP."

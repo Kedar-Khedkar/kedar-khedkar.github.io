@@ -27,7 +27,6 @@ tags:
 author: kedarkhedkar
 date: 2026-05-15 10:00:00 +0000
 slug: star-vs-snowflake-schema-explained
-canonical_url: https://kedar-khedkar.github.io/posts/star-vs-snowflake-schema-explained
 image:
     path: /assets/img/posts/star-snowflake-schema.png
     alt: star and snowflake schema

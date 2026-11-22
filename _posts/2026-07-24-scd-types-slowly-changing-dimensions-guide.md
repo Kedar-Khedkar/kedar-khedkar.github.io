@@ -29,7 +29,6 @@ tags:
 author: kedarkhedkar
 date: 2026-07-24 10:00:00 +0000
 slug: scd-types-slowly-changing-dimensions-guide
-canonical_url: https://kedar-khedkar.github.io/posts/scd-types-slowly-changing-dimensions-guide
 image:
     path: /assets/img/posts/scd-in-sql.png
     alt: SCD in SQL
