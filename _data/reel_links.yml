@@ -1,6 +1,25 @@
 # Links shown on the Reel Links tab. Add new entries at the top.
 # name and description are required. website, github, playstore and reel are optional;
 # each link field that is set shows as a button on the card.
+- name: Ollama
+  description: Runs open-source AI models like Qwen, Gemma and DeepSeek on your own computer, so your prompts stay private.
+  website: https://ollama.com
+  github: https://github.com/ollama/ollama
+  reel: Private AI on your own computer, Nov 2026
+
+- name: Bitwarden
+  description: Free, open-source password manager with end-to-end encryption, autofill and passkeys on every device.
+  website: https://bitwarden.com
+  github: https://github.com/bitwarden/clients
+  playstore: https://play.google.com/store/apps/details?id=com.x8bit.bitwarden
+  reel: Free password manager, Nov 2026
+
+- name: Termius
+  description: SSH, SFTP and Mosh client with a free Starter plan on Android, Windows, macOS, Linux and iOS.
+  website: https://termius.com
+  playstore: https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client
+  reel: SSH client for every device, Nov 2026
+
 - name: Obtainium
   description: Tracks apps you installed from GitHub, F-Droid and 20+ other sources, and updates them for you.
   github: https://github.com/ImranR98/Obtainium
