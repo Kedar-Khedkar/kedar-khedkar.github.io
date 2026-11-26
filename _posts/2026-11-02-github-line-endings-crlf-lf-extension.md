@@ -30,7 +30,7 @@ author: kedarkhedkar
 date: 2026-11-02 10:30:00 +0000
 slug: github-line-endings-crlf-lf-extension
 image:
-    path: /assets/img/posts/fix-github-line-ending-thumbnail.png
+    path: /assets/img/posts/fix-github-line-ending-thumbnail.webp
     alt: github line ending thumbnail
 og_title: "GitHub Line Endings Extension: Detect CRLF vs LF"
 og_description: "Built a Chrome extension that shows CRLF vs LF line endings

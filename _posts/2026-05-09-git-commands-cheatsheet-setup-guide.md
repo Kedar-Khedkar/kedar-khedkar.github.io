@@ -28,7 +28,7 @@ author: kedarkhedkar
 date: 2026-05-09 10:00:00 +0000
 slug: git-commands-cheatsheet-setup-guide
 image:
-    path: /assets/img/posts/github-cheatsheet.png
+    path: /assets/img/posts/github-cheatsheet.webp
     alt: github cheatsheet illustration
 
 og_title: "Git Commands Cheatsheet: Setup & Essential Guide"

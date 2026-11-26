@@ -30,7 +30,7 @@ author: kedarkhedkar
 date: 2026-07-24 10:00:00 +0000
 slug: scd-types-slowly-changing-dimensions-guide
 image:
-    path: /assets/img/posts/scd-in-sql.png
+    path: /assets/img/posts/scd-in-sql.webp
     alt: SCD in SQL
 og_title: "SCD Types Explained: Slowly Changing Dimensions Guide"
 og_description: "SCD Type 0 through 6 — plain-English explanations, SQL

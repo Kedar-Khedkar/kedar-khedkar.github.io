@@ -30,7 +30,7 @@ date: 2026-06-27 10:00:00 +0000
 mermaid: true
 slug: arr-stack-raspberry-pi5-media-server
 image:
-    path: /assets/img/posts/media-server.png
+    path: /assets/img/posts/media-server.webp
     alt: media server stack 
 og_title: "Arr Stack on Raspberry Pi 5: Self-Hosted Media Server"
 og_description: "Build a full self-hosted media stack on Raspberry Pi 5 —

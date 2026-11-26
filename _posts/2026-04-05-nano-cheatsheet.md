@@ -8,7 +8,7 @@ categories:
 tags: [nano, cheatsheet, text-editor, terminal]   # TAG names should always be lowercase
 pin: false
 image:
-    path: /assets/img/posts/nano-editor-cheatsheet.png
+    path: /assets/img/posts/nano-editor-cheatsheet.webp
     alt: GNU Nano text editor cheatsheet
 ---
 

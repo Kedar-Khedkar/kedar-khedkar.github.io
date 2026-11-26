@@ -7,7 +7,7 @@ categories: [Data Engineering, System Design]    # CATEGORY names should always 
 tags: [dbms, interview-prep, distributed-systems, databases]   # TAG names should always be lowercase
 pin: false
 image:
-    path: /assets/img/posts/cap-theorem.png
+    path: /assets/img/posts/cap-theorem.webp
     alt: cap theorem explained
 ---
 

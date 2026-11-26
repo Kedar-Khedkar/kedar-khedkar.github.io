@@ -28,7 +28,7 @@ author: kedarkhedkar
 date: 2026-05-25 10:00:00 +0000
 slug: data-warehousing-complete-guide-engineers
 image:
-  path: /assets/img/posts/data-warehousing-guide.png  
+  path: /assets/img/posts/data-warehousing-guide.webp  
   alt: Data Warehousing Guide
 
 og_title: "Data Warehousing Complete Guide for Data Engineers"

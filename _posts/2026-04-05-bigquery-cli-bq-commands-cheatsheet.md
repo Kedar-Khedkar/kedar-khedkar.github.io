@@ -15,7 +15,7 @@ og_description: "All essential BigQuery CLI (bq) commands in one place —
 og_type: article
 og_url: https://kedar-khedkar.github.io/posts/bigquery-cli-bq-commands-cheatsheet
 image:
-    path: /assets/img/posts/bq-cli-cheatsheet.png
+    path: /assets/img/posts/bq-cli-cheatsheet.webp
     alt: BigQuery CLI Cheatsheet
 ---
 

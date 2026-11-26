@@ -28,7 +28,7 @@ author: kedarkhedkar
 date: 2026-07-24 10:00:00 +0000
 slug: sql-group-by-aggregation-guide
 image:
-  path: /assets/img/posts/group-by-aggregation-in-sql.png
+  path: /assets/img/posts/group-by-aggregation-in-sql.webp
   alt: SQL GROUP BY and Aggregation
 
 og_title: "SQL GROUP BY and Aggregation: Complete Guide with Examples"

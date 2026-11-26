@@ -28,7 +28,7 @@ author: kedarkhedkar
 date: 2026-05-15 10:00:00 +0000
 slug: star-vs-snowflake-schema-explained
 image:
-    path: /assets/img/posts/star-snowflake-schema.png
+    path: /assets/img/posts/star-snowflake-schema.webp
     alt: star and snowflake schema
 og_title: "Star vs Snowflake Schema: Simple Explanation"
 og_description: "Plain-English breakdown of star vs snowflake schema —

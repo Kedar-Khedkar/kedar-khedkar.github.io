@@ -7,7 +7,7 @@ categories: [Data Engineering, Database Management]
 tags: [acid-properties, dbms, interview-prep, database-transactions, sql]
 pin: false
 image:
-    path: /assets/img/posts/acid-properties-explained.png
+    path: /assets/img/posts/acid-properties-explained.webp
     alt: Acid properties explained
 ---
 
