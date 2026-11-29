@@ -1,6 +1,12 @@
 # Links shown on the Reel Links tab. Add new entries at the top.
 # name and description are required. website, github, playstore and reel are optional;
 # each link field that is set shows as a button on the card.
+- name: Kiri
+  description: Free, open-source Docker Desktop alternative in Rust. Keeps your docker commands and Compose files, and can share localhost online.
+  website: https://runkiri.com
+  github: https://github.com/libracoder/kiri
+  reel: Docker Desktop alternative, Nov 2026
+
 - name: Ollama
   description: Runs open-source AI models like Qwen, Gemma and DeepSeek on your own computer, so your prompts stay private.
   website: https://ollama.com
